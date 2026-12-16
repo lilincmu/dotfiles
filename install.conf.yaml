@@ -19,6 +19,8 @@
     ~/.gitconfig:
     ~/.gitignore_global:
     ~/.config/brewfile/Brewfile:
+    ~/.claude/CLAUDE.md: AGENTS.md
+    ~/.codex/AGENTS.md: AGENTS.md
 
 - link:
     ~/.oh-my-zsh/custom/plugins/zsh-autosuggestions:
