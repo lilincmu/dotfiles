@@ -7,7 +7,7 @@
 
 ## Visuals
 
-I'm not a native English speaker, so visuals help me more than prose.
+Visuals help me more than prose.
 
 - Comparing 2 or more options: use a table with options as columns and pros, cons, cost or effort as rows. End with a one-line recommendation.
 - Explaining how something works: include a diagram. Use a component diagram for structure, a sequence diagram for ordered flows, a state diagram for lifecycles. To choose one, use the diagram-picker skill in li-skills.
