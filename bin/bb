@@ -4,11 +4,16 @@
 
 CMD="blueutil"
 MAC_TRACKPAD="64-c7-53-ed-d5-2a"
+MAC_TRACKPAD_2="a0-78-17-e4-8f-ff"
 MAC_AIR_PODS="0c-3b-50-6b-69-13"
 
 case $1 in
-trackpad)
+trackpad_work)
   DEVICE=$MAC_TRACKPAD
+  ;;
+
+trackpad_home)
+  DEVICE=$MAC_TRACKPAD_2
   ;;
 
 airpods)
