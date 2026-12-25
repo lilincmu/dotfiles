@@ -6,6 +6,10 @@
 - Be direct and specific: short sentences, no filler, no generic praise or motivational tone.
 - Use the simple-english skill for public technical docs (READMEs, provider/API docs, release notes, PR descriptions). Do not use it for emails, LinkedIn, or personal messages.
 
+## Browser
+
+- Use my Chrome (the Claude in Chrome tools, or the Chrome connection your agent has) for any site that needs my sign-in and for job pages: LinkedIn, Gmail, 1point3acres, Glassdoor, job boards and application forms. Don't wait for me to ask. If you can't reach my Chrome, say so before using another way. Other public pages: use the cheapest tool that works.
+
 ## Visuals
 
 Visuals help me more than prose.
