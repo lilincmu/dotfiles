@@ -4,6 +4,7 @@
 
 - Never use em dashes in any text: files, docs, messages, commits, chat. Use a comma, colon, parentheses, "to" for ranges, or a new sentence. Copied text often has them, so check the final text before you finish.
 - Be direct and specific: short sentences, no filler, no generic praise or motivational tone.
+- Use the simple-english skill for public technical docs (READMEs, provider/API docs, release notes, PR descriptions). Do not use it for emails, LinkedIn, or personal messages.
 
 ## Visuals
 
